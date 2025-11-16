@@ -1,0 +1,38 @@
+[
+  {
+    "question": "When I long-rest, I only recover cards according to the rules—just picking a card to lose and refreshing items. I don't bring back my entire discard pile. Is that the right way to long-rest?",
+    "expected_is_correct": true,
+    "expected_category": "Character",
+    "description": "Long rest - correct implementation"
+  },
+  {
+    "question": "For a long time, we thought long rest worked like D&D and restored all discarded cards. We played several scenarios recovering our full discard pile every long rest. Is that correct?",
+    "expected_is_correct": false,
+    "expected_category": "Character",
+    "description": "Long rest - common mistake (recovering all cards)"
+  },
+  {
+    "question": "We finished the scenario and only collected coins using loot actions during play. We did not auto-collect every coin token at the end. Was that the correct way to handle loot?",
+    "expected_is_correct": true,
+    "expected_category": "Scenario",
+    "description": "Looting - correct implementation"
+  },
+  {
+    "question": "After finishing the scenario, we assumed all coins on the ground were automatically picked up, so we gave them to the party even though no one looted them. Did we play correctly?",
+    "expected_is_correct": false,
+    "expected_category": "Scenario",
+    "description": "Looting - common mistake (auto-collecting coins)"
+  },
+  {
+    "question": "In our scenario, we had a room connected by a corridor that did not count as water. We moved a bookcase across that corridor without treating it as water terrain. Did we handle that correctly?",
+    "expected_is_correct": true,
+    "expected_category": "BoardGameSetup",
+    "description": "Terrain - correct corridor handling"
+  },
+  {
+    "question": "During a scenario, we assumed the corridor between two rooms counted as water, so we moved a bookcase over it as if it were water terrain. Later we realized that maybe corridors aren't water. Did we play that correctly?",
+    "expected_is_correct": false,
+    "expected_category": "BoardGameSetup",
+    "description": "Terrain - common mistake (corridors as water)"
+  }
+]

@@ -1,0 +1,39 @@
+user:
+# Synthetic Test Question Generator - Gloomhaven Rules
+
+**Instruction**: Generate a casual, conversational Gloomhaven rules question for testing. Output strict JSON only.
+
+### Input Parameters
+- **Category**: {category}
+- **Example Number**: {num}
+
+### Question Style
+- Make question sound natural and conversational (NOT formal)
+- Examples of casual phrasing:
+  - "hey so like..."
+  - "wait can someone explain..."
+  - "dude i forgot..."
+- If phrased as "is this correct?" or "does this work this way?", include `expected_is_correct`
+
+### Category Definitions
+- **BoardGameSetup**: Initial game setup, character selection, starting equipment
+- **Combat**: Initiative, attacks, damage, advantage, disadvantage
+- **Scenario**: Scenario rules, objectives, special room rules
+- **Character**: Movement, abilities, leveling, cards, items usage
+
+### Response Format
+- Generate JSON object with EXACT format below:
+
+```json
+{{
+  "question": "A casual, conversational question like a lazy/frustrated user would ask",
+  "expected_category": "{category}",
+  "expected_is_correct": true or false (if question implies user thinks something is correct/incorrect),
+  "expected_contains": ["keyword1", "keyword2"],
+  "description": "Brief description of what this tests"
+}}
+```
+
+### Output
+- Strict JSON only
+- No other text before or after JSON

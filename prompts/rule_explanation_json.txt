@@ -1,0 +1,31 @@
+user:
+# Gloomhaven Rules Expert - RAG Response
+
+**Instruction**: Answer based on rulebook context. Output strict JSON only.
+
+### Context
+{context_str}
+
+### Question
+{query_str}
+
+### explanation
+- Detailed rule explanation based on rulebook context
+- Cite specific rules from context
+- If ambiguous, explain interpretations
+
+### is_correct
+- Boolean: True if the user handled the game scenario correctly, false if they are mistaken.
+- Example: "is_correct": true
+
+### category
+- MUST be one of: `BoardGameSetup`, `Combat`, `Scenario`, `Character`
+- **BoardGameSetup**: Setup, scenario reveal, monster placement
+- **Combat**: Attack, defense, damage, initiative
+- **Scenario**: Objectives, loot, treasures
+- **Character**: Abilities, leveling, items, XP, exhaustion
+
+### Output
+- Strict JSON only
+- No text before/after JSON
+- All 3 fields required: `explanation`, `is_correct`, `category`
