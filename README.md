@@ -64,12 +64,6 @@ User Query → ReactAgent → Tools:
 - [`.env`](.env) - Environment variables (Ollama config, API keys, thresholds)
 - [`pyproject.toml`](pyproject.toml) - Dependencies & project metadata
 
-## 📖 Documentation
-
-- [`INTERVIEW_PREP.md`](INTERVIEW_PREP.md) - **Architecture deep dive** (412 lines)
-- [`DEBUG_USAGE.md`](DEBUG_USAGE.md) - Phoenix/logging guide (230 lines)
-- [`CLAUDE.md`](CLAUDE.md) - Project conventions for Claude Code
-
 ## 🧪 Evaluation Results
 
 From [`notebooks/demo.ipynb`](notebooks/demo.ipynb):
